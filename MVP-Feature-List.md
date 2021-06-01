@@ -6,6 +6,8 @@ Created using full-stack Javascript: React with Redux, Express, and PostgreSQL.
 
 * Users can sign up, sign in, log out
 
+* User authentication is implemented with 0Auth Node SDK
+
 * Users can use a demo login to try the site
 
 * Users can't access newsfeed without logging in
