@@ -2,6 +2,9 @@ This Twitter clone is a social media application that allows users to "tweet" to
 
 Created using full-stack Javascript: React with Redux, Express, and PostgreSQL.
 
+Libraries:
+SQL ORM: Sequelize
+
 ## New account creation, login, and guest/demo login
 
 * Users can sign up, sign in, log out
