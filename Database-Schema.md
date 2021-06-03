@@ -9,4 +9,4 @@
 | created_at  | datetime  |                 |
 | updated_at  | datetime  |                 |
 
-* A user has tweets
+* A user has tweets, followed user
