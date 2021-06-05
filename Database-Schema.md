@@ -4,7 +4,7 @@
 |-------------|-----------|-----------------|
 | id          | integer   | primary key     |
 | email       | string    | indexed, unique |
-| handle      | string    |                 |
+| handle      | string    | indexed, unique |
 | description | string    |                 |
 | name        | string    |                 |
 | created_at  | datetime  |                 |
