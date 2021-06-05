@@ -23,6 +23,8 @@ SQL ORM: Sequelize
 
 * Full CRUD for tweets: user can create, read, update, and delete tweets.
 
+* _Bonus: Add likes, replies, and retweets._
+
 * Adequate styling
 
 * Smooth, bug-free navigation
