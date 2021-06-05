@@ -23,7 +23,7 @@ SQL ORM: Sequelize
 
 * Full CRUD for tweets: user can create, read, update, and delete tweets.
 
-* _User can add hashtags and mentions to the tweet._
+* _Bonus: User can add hashtags and mentions to the tweet._
 
 * _Bonus: Add likes, replies, and retweets._
 
