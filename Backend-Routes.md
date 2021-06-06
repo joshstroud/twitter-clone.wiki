@@ -4,6 +4,7 @@
 * ```POST /api/users ``` - sign up
 * ```GET /api/users ``` - get short list of all users
 * ```GET /api/users/:userId ``` - get user data for specified user
+* ```PUT /api/users/:userId ``` - update specified user
 
 ### session
 * ```POST /api/session ``` - log in
