@@ -3,6 +3,7 @@
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
 | id          | integer   | primary key     |
+| password_digest | string | |
 | email       | string    | indexed, unique |
 | handle      | string    | indexed, unique |
 | description | string    |                 |
