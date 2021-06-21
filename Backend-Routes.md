@@ -5,6 +5,9 @@
 * ```GET /api/users ``` - get short list of all users
 * ```GET /api/users/:userId ``` - get user data for specified user
 * ```PUT /api/users/:userId ``` - update specified user
+* ```GET /api/users/:userId/following ``` - gets following users for specified user
+* ```GET /api/users/:userId/followed ``` - gets followed user for specified user
+
 
 ### session
 * ```POST /api/session ``` - log in
@@ -18,7 +21,5 @@
 * ```DELETE /api/tweets/:tweetId``` - remove a note
 
 ### follows
-* ```GET /api/follows?user_id={:userId}``` - return all following users for a given user
-* ```GET /api/follows?follower_id={:followerId}``` - return all followed users for a given user
 * ```POST /api/follows``` - create a follow
 * ``` DELETE /api/follows/:follow``` - remove a follow
