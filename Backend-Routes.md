@@ -22,4 +22,4 @@
 
 ### follows
 * ```POST /api/follows``` - create a follow
-* ``` DELETE /api/follows/:follow``` - remove a follow
+* ``` DELETE /api/follows/:followId``` - remove a follow
