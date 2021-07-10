@@ -6,7 +6,7 @@
 * ```GET /api/users/:userId ``` - get user data for specified user
 * ```PUT /api/users/:userId ``` - update specified user
 * ```GET /api/users/:userId/following ``` - gets following users for specified user
-* ```GET /api/users/:userId/followed ``` - gets followed user for specified user
+* ```GET /api/users/:userId/followed ``` - gets followed users for specified user
 
 
 ### session
