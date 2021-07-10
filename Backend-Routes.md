@@ -19,6 +19,7 @@
 * ```POST /api/tweets``` - create a tweet
 * ```PATCH /api/tweets/:tweetId``` - edit a note
 * ```DELETE /api/tweets/:tweetId``` - remove a note
+* ```GET /api/tweets/feed?user_id={:userId}``` - return latest tweets followed by a user, used for user feed
 
 ### follows
 * ```POST /api/follows``` - create a follow
